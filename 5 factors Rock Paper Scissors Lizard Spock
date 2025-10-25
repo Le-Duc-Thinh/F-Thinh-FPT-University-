@@ -1,0 +1,70 @@
+#Rock paper scissors
+import random
+gameplay = "Menu"
+rock = "✊"
+paper = "✋"
+scissors = "🤞"
+lizard = "🦎"
+spock = "🖖"
+#games:
+
+while gameplay != "Exist":
+ print("===================")
+ print("Rock Paper Scissors")
+ print("===================")
+
+ print("1) ✊")
+ print("2) ✋")
+ print("3) 🤞")
+ print("4) 🦎")
+ print("5) 🖖")
+ computer = random.randint(1,5)
+ player = int(input("Pick a number: "))
+ #Display choosing..
+ if computer == 1:
+  print(f"Computer chose: {rock}")
+ elif computer == 2:
+  print(f"Computer chose: {paper}")
+ elif computer == 3:
+  print(f"Computer chose: {scissors}")
+ elif computer == 4: 
+  print(f"Computer chose: {lizard}")
+ else:
+  print(f"Computer chose: {spock}")
+
+ if player == 1:
+  print(f"You chose: {rock}")
+ elif player == 2:
+  print(f"You chose: {paper}")
+ elif player == 3:
+  print(f"You chose: {scissors}")
+ elif player == 4:
+  print(f"You chose: {lizard}")
+ elif player == 5:
+  print(f"You chose: {spock}")
+ else:
+  print("Invalid choices.. please try again!")
+  gameplay = "Menu"
+  #Game rules:
+ if computer == player:
+  print("It's a tie!")
+  gameplay = "Again!?"
+ elif (computer == 1 and player == 3) or (computer == 1 and player == 4) or (computer == 2 and player == 1) or (computer == 2 and player == 5) or (computer == 3 and player == 2) or (computer == 3 and player == 4) or (computer == 4 and player == 5) or (computer == 4 and player == 2) or (computer == 5 and player == 3) or (computer == 5 and player == 1):
+  print("Computer won!")
+  gameplay = "Again!?"
+ elif player >= 1 and player <= 5:
+  print("You won")
+  gameplay = "Again!?"
+ else:
+  gameplay = "Menu"
+
+ while gameplay == "Again!?":
+  again = input("Do u want to play again? (y/n): ").strip()
+  if again == "y":
+   gameplay = "Menu"
+  else:
+   gameplay = "Exist"
+   print("Thanks for playing my game!")
+   
+
+  
