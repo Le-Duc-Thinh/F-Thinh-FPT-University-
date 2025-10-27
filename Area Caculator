@@ -1,0 +1,59 @@
+menu = "main"
+
+while menu != "Exist":
+ print("==================")
+ print("Area Calculator 📐")
+ print("==================")
+
+ print("1) Triangle")
+ print("2) Rectangle")
+ print("3) Square")
+ print("4) Circle")
+ print("5) Quit")
+
+
+#Menu logs:
+
+ choice = int(input("Which shape: "))
+
+ if choice > 0 and choice <= 5:
+  if choice == 3:
+     side = float(input("Side = "))
+     square = side ** 2
+     print(f"The area is {square}")
+     menu = "again"
+  elif choice == 2:
+     length = float(input("Length = "))
+     width = float(input("Width = "))
+     rectangle = length * width
+     print(f"The area is {rectangle}")
+     menu = "again"
+  elif choice == 1:
+    height = float(input("Height = "))
+    base = float(input("Base = "))
+    Triangle = (height * base)/2
+    print(f"The area is {Triangle}")
+    menu = "again"
+  elif choice == 4:
+    radius = float(input("Radius = "))
+    circle = 3.141592653589793 * (radius ** 2)
+    print(f"The area is {circle}")
+    menu = "again"
+  else:
+    menu = "Exist"
+    print("Thanks u for participating")
+    
+#Again
+     
+  while menu == "again":
+   again = input("Do u want to play again? (y/n) ").strip()
+   if again == "y":
+    menu = "main"
+   elif again == "n":
+    menu = "Exist"
+    print("Thanks for playing the game!")  
+   else:
+     print("Invalid choice.. please type y or n")
+          
+ else:
+   print("Invalid choice.. Please try again.")   
